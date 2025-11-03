@@ -1,0 +1,51 @@
+*
+{
+     box-sizing:border-box ;
+    font-style: tahoma;
+    background-color: darkcyan;
+    
+}
+
+.navbar{
+    padding: 10px 20px;
+    text-align: center;
+    display: flex;
+    justify-content: right;
+    align-items: right;
+}
+
+.logo{
+    width: 100px;
+}
+.logo img{
+    width: 100%;
+}
+    .banner-content{
+        display: flex;
+        align-items: right;
+    }
+.banner-image{
+    margin-right: 20px;
+    margin-left: 20px;
+    width: 50%;
+    height: auto;
+}
+.banner-description{
+    width: 50%;
+}
+.nav{
+   padding: 20px 20px; 
+   text-align: center;
+   justify-content: right;
+   align-items: right;
+}
+.socialmedia{
+    margin-top: 50px;
+}
+.socialmedia img{
+    width: 30px;
+    height: auto;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+}
